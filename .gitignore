@@ -1,0 +1,4 @@
+.DS_Store
+node_modules/
+*.log
+erasmus-zsz5-dane-lokalne.json
