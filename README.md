@@ -4,6 +4,8 @@ Responsywny panel planowania mobilności na konkurs 2027, oparty na ustaleniach 
 
 ## Uruchomienie
 
+**Prosty widok informacyjny:** otwórz [`erasmus-informacje.html`](erasmus-informacje.html) bezpośrednio w przeglądarce. To jeden samodzielny plik z porównaniem partnerów, projektami, terminami, brakującymi informacjami i źródłami. Działa bez serwera i bez dostępu do sieci (poza otwieraniem zewnętrznych źródeł). Zawiera wyszukiwanie ofert oraz format do wydruku/PDF. Po zmianie `data.js` odśwież go poleceniem `node scripts/build-info.mjs`.
+
 Strona nie wymaga instalacji zależności ani budowania. Otwórz `index.html` lub uruchom z katalogu projektu:
 
 ```sh
